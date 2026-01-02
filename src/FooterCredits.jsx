@@ -100,8 +100,8 @@ const FooterCredits = () => {
             >
                 <h1 className="text-4xl md:text-6xl font-[200] mb-8 tracking-tight">Crafted by <br /><strong className="font-normal">Jainam_CODE</strong></h1>
                 <div className="flex gap-8 text-2xl text-white/50">
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-white hover:-translate-y-1 transition-all"><i className="fab fa-github"></i></a>
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white hover:-translate-y-1 transition-all"><i className="fab fa-x-twitter"></i></a>
+                    <a href="https://github.com/JainamDosi" target="_blank" rel="noopener noreferrer" className="hover:text-white hover:-translate-y-1 transition-all"><i className="fab fa-github"></i></a>
+                    <a href="https://x.com/CodeJ31969" target="_blank" rel="noopener noreferrer" className="hover:text-white hover:-translate-y-1 transition-all"><i className="fab fa-x-twitter"></i></a>
                 </div>
             </div>
         </section>
